@@ -1,0 +1,42 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: grid;
+    grid-template: repeat(5 1fr) / 1 1fr;
+}
+
+header div {
+    display: flex;
+    flex-direction: row;
+    padding: 0.6rem 0.9rem;
+    background-color: bisque;
+    border: 2px solid black;
+}
+
+nav, section {
+    display: flex;
+    flex-direction: row;
+}
+
+.lname, .social {
+    padding-left: 1rem;
+}
+
+nav {
+    padding-left: 8rem;
+}
+
+main {
+    grid-area: 2 / 1 / 5 / 1;
+    display: flex;
+    margin-top: 3rem;
+}
+
+.images {
+    padding-right: 8rem;
+    padding-left: 1rem;
+}
