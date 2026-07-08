@@ -4,17 +4,15 @@
     padding: 0;
 }
 
-body {
-    display: grid;
-    grid-template: repeat(5 1fr) / 1 1fr;
+header {
+    position: absolute;
+    z-index: 50;
 }
 
 header div {
     display: flex;
     flex-direction: row;
     padding: 0.6rem 0.9rem;
-    background-color: bisque;
-    border: 2px solid black;
 }
 
 nav, section {
@@ -22,7 +20,24 @@ nav, section {
     flex-direction: row;
 }
 
-.lname, .social {
+.name {
+    color: rgb(115, 115, 115);
+}
+
+#fname {
+    font-weight: bold;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;
+    font-size: 110px;
+}
+
+#lname {
+    font-style: italic;
+    font-size: 110px;
+}
+
+/* 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif*/
+
+.social {
     padding-left: 1rem;
 }
 
@@ -30,13 +45,14 @@ nav {
     padding-left: 8rem;
 }
 
-main {
-    grid-area: 2 / 1 / 5 / 1;
-    display: flex;
-    margin-top: 3rem;
-}
+/* .images {
+    position: relative;
+} */
 
-.images {
-    padding-right: 8rem;
-    padding-left: 1rem;
+img {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    max-height: 1300px;
+    z-index: 25;
 }
