@@ -35,8 +35,6 @@ nav, section {
     font-size: 110px;
 }
 
-/* 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif*/
-
 .social {
     padding-left: 1rem;
 }
@@ -45,10 +43,6 @@ nav {
     padding-left: 8rem;
 }
 
-/* .images {
-    position: relative;
-} */
-
 img {
     position: absolute;
     top: 0px;
@@ -56,3 +50,5 @@ img {
     max-height: 1300px;
     z-index: 25;
 }
+
+/* figure out hovering because the images are stacked so you can't access any of the bottom images */
