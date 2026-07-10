@@ -4,9 +4,13 @@
     padding: 0;
 }
 
+body {
+    background-image: linear-gradient(to bottom, rgb(84, 84, 84, 1), rgb(84, 84, 84, 0));
+}
+
 header {
     position: absolute;
-    z-index: 50;
+    background-image: linear-gradient(to bottom, rgb(84, 84, 84, 1), rgb(84, 84, 84, .6));
 }
 
 header div {
@@ -21,7 +25,8 @@ nav, section {
 }
 
 .name {
-    color: rgb(115, 115, 115);
+    color: rgb(208, 208, 208);
+    z-index: 50;
 }
 
 #fname {
@@ -36,11 +41,25 @@ nav, section {
 }
 
 .social {
-    padding-left: 1rem;
+    padding-left: 2rem;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+#insta:link {
+    text-decoration: none;
+}
+#insta:visited {
+    color: black;
+    text-decoration: none;
+}
+#insta:hover {
+    text-decoration: underline;
 }
 
 nav {
     padding-left: 8rem;
+    align-items: center;
 }
 
 img {
